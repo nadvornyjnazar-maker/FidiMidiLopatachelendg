@@ -7,3 +7,5 @@
 
 ## Перевірка
 python -m unittest -v
+
+## Кінець
